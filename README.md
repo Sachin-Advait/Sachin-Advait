@@ -3,7 +3,7 @@
 ### Glad to see you here!
 I'm a self-taught programmer & developer from India. I'm a passionate learner who's always willing to learn and work across technologies. I'm currently into cross-platform mobile apps development using Google Flutter & Dart Programing Language.
 
-<img align="right" width="400" height="300" alt="developer" src="https://github.com/Eklavya-Sachin/Eklavya-Sachin/blob/main/developer.gif?raw=true" width="700" height="520" />
+<img align="right" width="400" height="300" alt="developer" src="https://github.com/Sachin-Advait/Sachin-Advait/blob/main/developer.gif?raw=true" width="700" height="520" />
 
 ### Talking about Personal Stuffs:
 
